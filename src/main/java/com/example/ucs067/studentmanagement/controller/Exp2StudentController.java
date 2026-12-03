@@ -16,7 +16,6 @@ public class Exp2StudentController {
     @GetMapping("/student")
     public Student getStudent() {
         return new Student(
-                1,
                 "Rahul",
                 "rahul@example.com"
         );
@@ -25,9 +24,9 @@ public class Exp2StudentController {
     @GetMapping("/students")
     public List<Student> getStudents() {
         return List.of(
-                new Student(1, "Rahul", "rahul@example.com"),
-                new Student(2, "Priya", "priya@example.com"),
-                new Student(3, "Amit", "amit@example.com")
+                new Student("Rahul", "rahul@example.com"),
+                new Student("Priya", "priya@example.com"),
+                new Student("Amit", "amit@example.com")
         );
     }
 }
