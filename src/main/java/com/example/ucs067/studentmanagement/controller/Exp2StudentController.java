@@ -1,17 +1,17 @@
 package com.example.ucs067.studentmanagement.controller;
 
-import java.util.List;
+
+
 import com.example.ucs067.studentmanagement.Student;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-@RestController
-public class HelloController {
+import java.util.List;
 
-    @GetMapping("/hello")
-    public String hello() {
-        return "Hello, Spring Boot!";
-    }
+@RestController
+@RequestMapping("/exp2")
+public class Exp2StudentController {
 
     @GetMapping("/student")
     public Student getStudent() {
@@ -31,4 +31,3 @@ public class HelloController {
         );
     }
 }
-
